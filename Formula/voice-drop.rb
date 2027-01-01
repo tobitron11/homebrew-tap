@@ -1,9 +1,10 @@
 class VoiceDrop < Formula
-  desc "Hold a hotkey, speak, and send the text to an Orca bot or chat"
+  desc "Global voice input for Orca: hold a hotkey, speak, text goes to your agent"
   homepage "https://github.com/tobitron11/voice-drop"
   url "https://github.com/tobitron11/voice-drop.git",
-      tag:      "v0.1.0",
-      revision: "673e5754ae27fde00deda4596c630d7d2e81ceb0"
+      tag:      "v0.2.0",
+      revision: "c83873eb45d7b3ebe4d4e55d703bc1b045062c37"
+  license "MIT"
   head "https://github.com/tobitron11/voice-drop.git", branch: "main"
 
   depends_on arch: :arm64

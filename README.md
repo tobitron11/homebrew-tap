@@ -1,6 +1,6 @@
 # Homebrew tap for Voice Drop
 
-Voice Drop is a macOS menu bar app: hold a hotkey, speak, and the text goes to an Orca bot or chat.
+Voice Drop is global voice input for [Orca](https://github.com/stablyai/orca): hold a hotkey in any app, speak, and the text goes to the agent or bot you picked. Source and details: [tobitron11/voice-drop](https://github.com/tobitron11/voice-drop).
 Apple silicon, macOS 14 or later, the Command Line Tools (`xcode-select --install`) and Orca.
 
 ```sh
